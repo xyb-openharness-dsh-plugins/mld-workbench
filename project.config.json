@@ -1,0 +1,18 @@
+{
+  "packageName": "@xyb-community/mld-workbench",
+  "title": "异染性脑白质营养不良患者工作台",
+  "repository": "https://github.com/xyb-openharness-dsh-plugins/mld-workbench",
+  "description": "异染性脑白质营养不良（MLD · 罕见病 #49）专科全流程工作台",
+  "slug": "mld-workbench",
+  "layoutMode": "business-first",
+  "businessWidth": 0.65,
+  "targetUsers": "异染性脑白质营养不良患儿家长、成人型患者及神经内科/移植科专科医生",
+  "scenario": "ARSA酶活性与尿硫苷脂追踪、头颅MRI Loes评分与GMFC-MLD运动分级监测、基因治疗/移植嵌合与胆囊息肉随访、真实世界临床试验匹配",
+  "coreFlow": [
+    "进入看板查看当前档案、GMFC-MLD运动分级与急救安全提示",
+    "录入ARSA活性、尿硫苷脂、MRI Loes评分与神经传导/胆囊超声指标",
+    "在一图秀中对照治疗泳道与多指标趋势及离散症状节点",
+    "在临床研究模块匹配真实试验"
+  ],
+  "completion": "输出标准化指标趋势、3D 翻转卡、一图秀多指标图表与试验推荐"
+}

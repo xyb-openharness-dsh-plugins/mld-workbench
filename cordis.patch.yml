@@ -1,0 +1,5 @@
+- insert:
+    - id: mld-main
+      name: "@xyb-community/mld-workbench"
+      config:
+        root: !!js dshHomePath('mld')
