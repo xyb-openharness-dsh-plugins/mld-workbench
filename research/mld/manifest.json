@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "disease": "Metachromatic Leukodystrophy (MLD / Arylsulfatase A Deficiency)",
+  "snapshotDate": "2026-11-25",
+  "retrievedAt": "2026-11-25T12:51:10.933Z",
+  "source": "clinicaltrials_gov",
+  "activeStatuses": [
+    "RECRUITING",
+    "NOT_YET_RECRUITING",
+    "ACTIVE_NOT_RECRUITING",
+    "ENROLLING_BY_INVITATION",
+    "AVAILABLE",
+    "COMPLETED"
+  ],
+  "queries": [
+    "Metachromatic Leukodystrophy",
+    "Arylsulfatase A Deficiency",
+    "Atidarsagene autotemcel MLD",
+    "OTL-200 Metachromatic Leukodystrophy",
+    "ARSA Metachromatic Leukodystrophy"
+  ],
+  "rawUniqueCount": 37,
+  "excludedCount": 4,
+  "recordCount": 33,
+  "dbCount": 33,
+  "sourceStatusRows": 5,
+  "chinaSiteCount": 2,
+  "files": {
+    "trials.jsonl": {
+      "sha256": "9d217bc7ee249024351e30812c2461b6a6033b853492cd7b8667040993e2511f",
+      "bytes": 156121
+    },
+    "trials.sqlite": {
+      "sha256": "d4d91ed7a580b18ed188bacbe6c70c0b7058ffadc5f368242e590364e4cfc837",
+      "bytes": 184320
+    },
+    "SUMMARY.md": {
+      "sha256": "01589b277e7515df4da30c6a3ab4574f8eb8a3b4efcb01d7eb53ab4e3e43818a",
+      "bytes": 3162
+    }
+  }
+}
